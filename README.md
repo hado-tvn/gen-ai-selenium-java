@@ -23,7 +23,7 @@ src/
 - Sample test cases for demonstration
 
 ## Getting Started
-
+- [Update your Gemini API KEY](https://github.com/hado-tvn/gen-ai-selenium-java/blob/main/src/main/java/ai/AI.java#L27)
 ### Prerequisites
 - Java 24
 - Maven 3.x
